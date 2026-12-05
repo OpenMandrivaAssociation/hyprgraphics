@@ -1,10 +1,10 @@
 %define libname %mklibname hyprgraphics
 %define devname %mklibname -d hyprgraphics
 
-%define major 6
+%define major 7
 
 Name:           hyprgraphics
-Version:        0.7.0
+Version:        0.8.0
 Release:        1
 Summary:        Hyprland graphics / resource utilities
 License:        GPL3.0
@@ -27,6 +27,7 @@ BuildRequires:  pkgconfig(libpng)
 BuildRequires:	pkgconfig(pangocairo)
 BuildRequires:	pkgconfig(librsvg-2.0)
 BuildRequires:  pkgconfig(opengl)
+BuildRequires:	giflib-devel
 
 # Optional but disable for now.
 #BuildRequires:	pkgconfig(libheif)
